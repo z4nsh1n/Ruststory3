@@ -1,0 +1,15 @@
+[package]
+name = "Cavestory3"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.thag_profiler]
+version = "1.0.1"
+features = ["full_profiling"]
+
+# [dependencies]
+# sdl2 = "0.38.0"
+
+[dependencies.sdl2]
+version = "0.38.0"
+features = ["image"]
